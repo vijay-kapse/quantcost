@@ -8,7 +8,7 @@ name: Release to PyPI
 #   https://pypi.org/manage/account/publishing/
 #     PyPI Project Name: quantcost
 #     Owner:             vijay-kapse
-#     Repository name:   EdgeLLM        (the repo, not the package)
+#     Repository name:   quantcost      (the repo; was EdgeLLM)
 #     Workflow name:     release.yml
 #     Environment name:  pypi           (required - this job declares it)
 #
