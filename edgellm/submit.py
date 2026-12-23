@@ -20,7 +20,7 @@ import tempfile
 from collections.abc import Callable
 from pathlib import Path
 
-UPSTREAM = "vijay-kapse/EdgeLLM"
+UPSTREAM = "vijay-kapse/quantcost"
 COMMUNITY_PATH = "results/community"
 DEFAULT_BRANCH = "main"
 

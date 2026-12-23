@@ -52,7 +52,7 @@ variable "use_spot" {
 variable "repo_url" {
   description = "Git URL cloned onto the instance at boot."
   type        = string
-  default     = "https://github.com/vijay-kapse/EdgeLLM.git"
+  default     = "https://github.com/vijay-kapse/quantcost.git"
 }
 
 variable "ami_name_filter" {

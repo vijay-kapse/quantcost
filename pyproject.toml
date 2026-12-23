@@ -61,9 +61,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/vijay-kapse/EdgeLLM"
-Leaderboard = "https://github.com/vijay-kapse/EdgeLLM/blob/main/results/LEADERBOARD.md"
-Issues = "https://github.com/vijay-kapse/EdgeLLM/issues"
+Homepage = "https://github.com/vijay-kapse/quantcost"
+Leaderboard = "https://github.com/vijay-kapse/quantcost/blob/main/results/LEADERBOARD.md"
+Issues = "https://github.com/vijay-kapse/quantcost/issues"
 
 [project.scripts]
 quantcost = "edgellm.cli:main"

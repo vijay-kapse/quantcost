@@ -2,7 +2,7 @@
 
 **Find out what quantization actually costs you — on your machine, not someone else's.**
 
-[![CI](https://github.com/vijay-kapse/EdgeLLM/actions/workflows/ci.yml/badge.svg)](https://github.com/vijay-kapse/EdgeLLM/actions/workflows/ci.yml)
+[![CI](https://github.com/vijay-kapse/quantcost/actions/workflows/ci.yml/badge.svg)](https://github.com/vijay-kapse/quantcost/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/quantcost)](https://pypi.org/project/quantcost/)
 [![Python](https://img.shields.io/pypi/pyversions/quantcost)](https://pypi.org/project/quantcost/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
